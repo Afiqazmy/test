@@ -1,0 +1,80 @@
+python -m venv myvenv
+
+myvenv\Scripts\activate
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+PythonBootcampC4 (Folder name)
+
+cd python (change direction at terminal)
+
+# Day 1 (files name.py) - 5/1/2026
+python 01_variables_data_types.py
+python 02_string_manipulation.py
+
+# Day 2 (files name.py) - 6/1/2026
+python 03_io_validation.py
+python 04_conditional_statement.py
+python 05_loops.py
+python 06_lists.py
+
+(python sytax)-Dont memorize. Try to Understand.
+https://www.w3schools.com/python/python_syntax.asp
+
+AI agent
+Github Copilot - integrated with VScode
+Gemini - good for content creation 
+Chatgpt - For general 
+Claude - good for coding
+
+https://github.com/Bro-chill/notes/blob/main/github_copilot_tutorial.md (Zarul notes)
+
+Q: zarol how u make the code all comment?
+A: ctrl-slash
+
+git add .
+git commit -m "updated repo"
+git push
+
+# Day 3 (files name.py) - 7/1/2026
+python 07_tuples.py
+python 08_sets.py
+python 09_dictionaries.py
+
+Kaggle(website) : world competition for dev & head hunters looking for talent to hire
+Presentation day : 29 & 30/1/2026. Have once pre-present before final present to avoid last minute emergency
+
+https://github.com/Bro-chill/fundamental_programming_languages
+
+
+# Day 4 (files name.py) - 8/1/2026
+python 10_functions.py
+python 11_error_handling.py
+python 12_classes_object.py
+python 13_oop.py
+
+What is Pendant (iphone new product)?? LLM (Learning machine)??
+
+https://www.w3schools.com/python/python_ref_exceptions.asp (Type and description of Errors)
+
+2 weeks for cover all syllabus python class
+1 and half weeks for project development
+half weeks for debug, mock/pre-presentation (anytime before final presentation) and final presentation (29 & 30/1/26)
+
+
+# Day 5 (files name.py) - 9/1/2026
+python 14_modules_libraries.py  (End of python fundamental)
+python 15_sqlite.py 
+python 16_mongo.py
+
+# Day 6 (files name.py) - 12/1/2026
+python 17_fastsql.py 
+
+uvicorn file_name:app
+http://127.0.0.1:8000/docs
+
+# Day 7 (files name.py) - 13/1/2026
+python 18_fastmongo.py
+
+# Day 8 (files name.py) - 14/1/2026
+python streamlit_app.py
